@@ -6,7 +6,7 @@ There have been a few changes to the options from 2.x to 3.x
 
 ### Language Options
 
-The properties for modifying the text of the calendar are now all grouped in `opts.lang`.
+The properties for modifying the text of the calendar are now all grouped beneath the `lang` option.
 
 For example, say you wanted to change the "Close" button to instead say "Hide", the following snippet shows how you would do that in 2.x vs 3.x. All language specific properties from 2.x have also moved into the `lang` option.
 
